@@ -83,7 +83,7 @@ function renderChapter(chapter, i) {
   heading.append(element("p", "eyebrow", "CHAPTER " + String(i + 1).padStart(2, "0")), title, element("p", "", chapter.intro));
   const artFrame = element("div", "panel panel-" + chapter.scene);
   const art = element("img");
-  art.src = "assets/scene-" + chapter.scene + ".svg";
+  art.src = "assets/scenes-v2.webp";
   art.alt = chapter.alt;
   art.loading = "lazy";
   art.width = 1254;

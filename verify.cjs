@@ -11,7 +11,7 @@ const ids = book.flatMap(c => [c.id, ...c.lessons.map(l => l.id)]);
 assert.equal(new Set(ids).size, ids.length);
 const cast = new Set(['Rahul','Kirti','Bharath','Mamatha','Mihir','Anjali','Meera','Prashanth','Riya','Manas','Aria']);
 for (const c of book) {
-  assert.ok(fs.existsSync(path.join(__dirname, `dist/assets/scene-${c.scene}.svg`)));
+  assert.ok(fs.existsSync(path.join(__dirname, 'dist/assets/scenes-v2.webp')));
   for (const [speaker, sentence, translation] of c.dialogue) {
     assert.ok(cast.has(speaker));
     assert.ok(sentence && translation);

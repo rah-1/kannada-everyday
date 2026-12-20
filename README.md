@@ -6,7 +6,7 @@ An original illustrated beginner book for conversational Kannada in Roman letter
 
 ## Editing
 
-The published reader lives in `dist/`. Edit `build_book.py` and run `python build_book.py` to regenerate `dist/book.js`. The reader, styles, HTML, and SVG artwork can be edited directly.
+The published reader lives in `dist/`. Edit `build_book.py` and run `python build_book.py` to regenerate `dist/book.js`. The reader, styles, and HTML can be edited directly. Cover and chapter artwork lives in `dist/assets/`.
 
 Run locally with `python -m http.server 8000 --directory dist`.
 
@@ -14,7 +14,7 @@ Pushes to `main` publish through GitHub Actions. Lesson completion and reading p
 
 ## Language and illustrations
 
-The pronunciation guide documents this edition’s readable spelling, including dental th/dh versus retroflex t/d and the remaining n/l ambiguities. Names retain their normal spellings. The language is a first edition awaiting native-speaker editorial review. Dialogues and SVG illustrations are original.
+The pronunciation guide documents this edition’s readable spelling, including dental th/dh versus retroflex t/d and the remaining n/l ambiguities. Names retain their normal spellings. The language is a first edition awaiting native-speaker editorial review. Dialogues are original. Original generated illustrations match the Malayalam edition’s sparse cartoon style, with distinct characters interacting in scenes.
 
 The index covers a common beginner reference set, with explicit person and usage labels. Nonpast forms cover routines and future plans. Links point to actual examples in dialogues or exercises. Forms without a book example remain visible without a link.
 
