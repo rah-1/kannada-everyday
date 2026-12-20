@@ -72,7 +72,17 @@ C('more-things-to-do','More things to do','tea','Bharath checks on the preparati
  L('more-past','Use more everyday past forms','kudidhe / thindhe / noodidhe / oodhidhe','Different verbs have different past stems. kudidhe is “I drank,” thindhe “I ate,” noodidhe “I saw,” and oodhidhe “I read.” Use the index to compare them.','In thindhe the first th and the dh are dental stops. In kudidhe the first d is curled back, while dh is dental. Avoid turning th into the English sound in “thin.”',[['naanu niiru kudidhe.','I drank water.'],['naanu thindhe.','I ate.'],['naanu pusthaka oodhidhe.','I read a book.']],[['naanu','I'],['niiru','water'],['kudidhe','drank']]),
  L('need-and-dont','Say what needs doing','action in -a + beeku / beeda / beedi','barabeeku means “need to come.” maadabeeku means “need to do.” A negative instruction uses beeda for familiar “you” and beedi for respectful “you.”','These are conventional grammatical forms, so the book writes maadabeeku together. Ongoing auxiliary phrases remain spaced. The index includes reference forms even when a lesson does not use them.',[['naale beega barabeeku.','You need to come early tomorrow.'],['naanu kelasa maadabeeku.','I need to do the work.'],['iiga hoogabeedi.','Please don’t go now.']],[['naale','tomorrow'],['beega','early'],['barabeeku','need to come']])])
 
-# Correct editorial placeholders before export.
+# Keep the chosen long vowel in familiar nonpast questions throughout.
+for chapter in book:
+    for turn in chapter['dialogue']:
+        turn[1]=turn[1].replace('maadthiyaa','maadthiiyaa').replace('barthiyaa','barthiiyaa')
+    for topic in chapter['lessons']:
+        for key in ('pattern','explain','note'):
+            topic[key]=topic[key].replace('maadthiyaa','maadthiiyaa').replace('barthiyaa','barthiiyaa')
+        for key in ('examples','drills'):
+            for pair in topic[key]:
+                pair[0]=pair[0].replace('maadthiyaa','maadthiiyaa').replace('barthiyaa','barthiiyaa')
+                pair[1]=pair[1].replace('maadthiyaa','maadthiiyaa').replace('barthiyaa','barthiiyaa')
 book[2]['dialogue'][4][1]='nanage kuudaa chahaa beeku.'
 book[7]['dialogue'][1][1]='nanage kuudaa. aadhare, iiga beeda.'
 book[4]['lessons'][1]['note']='The familiar questions here use niinu. With elders, learn the respectful past forms as a separate pattern. The index labels them explicitly so that present and past questions stay distinct.'

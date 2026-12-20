@@ -826,7 +826,7 @@ const book = [
     "dialogue": [
       [
         "Kirti",
-        "niinu dhinaa eenu maadthiyaa?",
+        "niinu dhinaa eenu maadthiiyaa?",
         "What do you do every day?"
       ],
       [
@@ -1120,7 +1120,7 @@ const book = [
     "dialogue": [
       [
         "Kirti",
-        "naale eenu maadthiyaa?",
+        "naale eenu maadthiiyaa?",
         "What will you do tomorrow?"
       ],
       [
@@ -1229,7 +1229,7 @@ const book = [
         "id": "when",
         "title": "Ask when someone will come",
         "pattern": "yaavaaga + action?",
-        "explain": "Put yaavaaga “when” before the action. maadthiyaa is a familiar “you” question, and barthiiraa is respectful.",
+        "explain": "Put yaavaaga “when” before the action. maadthiiyaa is a familiar “you” question, and barthiiraa is respectful.",
         "note": "In a question-word question the question word often carries enough information. Manas yaavaaga barthaane? keeps the ordinary third-person ending.",
         "examples": [
           [
@@ -1237,7 +1237,7 @@ const book = [
             "When will Manas come?"
           ],
           [
-            "niinu yaavaaga barthiyaa?",
+            "niinu yaavaaga barthiiyaa?",
             "When will you come?"
           ],
           [
@@ -1248,7 +1248,7 @@ const book = [
         "drills": [
           [
             "Say “When will you come?”",
-            "niinu yaavaaga barthiyaa?"
+            "niinu yaavaaga barthiiyaa?"
           ],
           [
             "Say “When will you come? (respectful)”",
